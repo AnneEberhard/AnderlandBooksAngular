@@ -96,6 +96,7 @@ export class ContactComponent implements AfterViewInit {
     event.preventDefault();
     if (this.fieldsFilled()) {
       const data = this.collectdata();
+      data.append('form_started', Math.floor(Date.now() / 1000).toString());
       this.disableFields();
       this.sendAnimation();
       try {
@@ -129,6 +130,11 @@ export class ContactComponent implements AfterViewInit {
     data.append('email', this.emailField.value);
     data.append('message', this.messageField.value);
     data.append('newsletter', '0');
+    // Spam-Schutz: Honeypot
+    data.append('website', '');
+
+    // Spam-Schutz: Zeitstempel
+    data.append('form_started', Math.floor(Date.now() / 1000).toString());
     return data;
   }
 
