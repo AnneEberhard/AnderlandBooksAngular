@@ -312,8 +312,8 @@
           ],
           "formats": {
             "eBook": {
-              "title": "Coming Soon",
-              "link": ""
+              "title": "Amazon (ebook)",
+              "link": "https://mybook.to/ElvenWay1"
             },
             "other": {
               "title": "",
@@ -328,7 +328,7 @@
         },
         {
           "id": "elvenway2",
-          "image": "assets/img/covers/coming soon.jpg",
+          "image": "assets/img/covers/elvenWay2.jpg",
           "paragraphs": [
             "Jann and Acanà now know what they are searching for - but that does not make their search easier. In addition, the bounty hunt-ers are still on their heels, threatening not only Acanà's quest, but their very lives. And last but not least - Jann is growing up and starting to question Acanà's lead.",
             "But her will is unbroken, and once Jann begins to understand her reasons why – what Derjam saw and wanted to protect so much – he puts his dreams on the backburner and all his energy into taking her home.",
@@ -336,8 +336,8 @@
           ],
           "formats": {
             "eBook": {
-              "title": "Coming Soon",
-              "link": ""
+              "title": "Amazon (ebook)",
+              "link": "https://mybook.to/ElvenWay2"
             },
             "other": {
               "title": "",
